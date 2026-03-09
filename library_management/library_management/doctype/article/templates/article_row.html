@@ -1,0 +1,22 @@
+<div class="d-flex align-items-center mb-4" style="gap: 30px;">
+
+    {% if doc.image %}
+        <img src="{{ doc.image }}" 
+             alt="{{ doc.name }}" 
+             width="130"
+             class="rounded shadow-sm">
+    {% endif %}
+
+    <div>
+        <h5 class="mb-1">
+            <a href="{{ doc.route }}" class="text-dark text-decoration-none">
+                {{ doc.name }}
+            </a>
+        </h5>
+
+        <p class="mb-0 text-muted">
+            By {{ doc.author }}
+        </p>
+    </div>
+
+</div>
